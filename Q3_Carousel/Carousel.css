@@ -1,0 +1,126 @@
+.car-wrap { max-width: 600px; margin: 0 auto; }
+
+.car-title {
+  font-size: 28px;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.car-stage {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  height: 320px;
+  cursor: grab;
+}
+
+.car-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.car-slide {
+  min-width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+}
+
+.car-slide-inner {
+  text-align: center;
+}
+
+.car-emoji {
+  font-size: 72px;
+  line-height: 1;
+  margin-bottom: 16px;
+  filter: drop-shadow(0 4px 20px currentColor);
+}
+
+.car-slide-label {
+  font-size: 26px;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  margin-bottom: 8px;
+}
+
+.car-slide-sub {
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.car-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(15, 15, 19, 0.7);
+  border: 1px solid var(--border);
+  color: var(--text);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+  z-index: 2;
+  backdrop-filter: blur(4px);
+  line-height: 1;
+}
+
+.car-btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.car-prev { left: 14px; }
+.car-next { right: 14px; }
+
+.car-paused {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: rgba(15, 15, 19, 0.8);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  color: var(--accent2);
+  backdrop-filter: blur(4px);
+}
+
+.car-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.car-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  background: var(--border);
+  transition: all 0.2s;
+}
+
+.car-dot.active {
+  background: var(--accent);
+  transform: scale(1.3);
+}
+
+.car-counter {
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 12px;
+}
